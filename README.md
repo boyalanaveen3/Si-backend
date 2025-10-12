@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Website Backend (TypeScript + Express + MongoDB)
 
 ## Quickstart
@@ -33,3 +34,13 @@
 - POST /api/auth/login
 
 # visinaryhub
+=======
+<<<<<<< HEAD
+# vhubbackend
+all backed api s
+=======
+# visinaryhub
+>>>>>>> d923806 (Initial commit)
+# backendcode
+# backendcode
+>>>>>>> 76bae8b (Initial commit)
