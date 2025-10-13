@@ -1,0 +1,1 @@
+{"level":"info","logger":"customer","message":"Submit customer form","request":{"body":{"email":"n@gmail.com ","message":"checking","name":"naveen","phone":9100129823},"ip":"::1","method":"POST","params":{},"query":{},"url":"/api/submit"},"response":{"meta":{"id":"68e3bc441139252b9179c477"},"status":201},"timestamp":"2025-10-06T12:55:32.326Z"}

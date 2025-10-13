@@ -1,0 +1,2 @@
+{"level":"info","logger":"page","message":"Get page","request":{"ip":"::ffff:127.0.0.1","method":"GET","params":{"slug":"home"},"query":{},"url":"/api/pages/home"},"response":{"meta":{"id":"68db7e0a3e15026f97dd96af"},"status":200},"timestamp":"2025-10-06T12:35:33.717Z"}
+{"level":"info","logger":"page","message":"Get page","request":{"ip":"::ffff:127.0.0.1","method":"GET","params":{"slug":"home"},"query":{},"url":"/api/pages/home"},"response":{"meta":{"id":"68db7e0a3e15026f97dd96af"},"status":200},"timestamp":"2025-10-06T12:41:48.884Z"}
