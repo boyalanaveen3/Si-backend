@@ -38,3 +38,41 @@
 {"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-06T12:34:01.434Z"}
 {"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-06T12:53:32.670Z"}
 {"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-06T12:53:32.682Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-13T09:51:33.502Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-13T09:51:33.505Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-13T10:02:14.867Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-13T10:02:14.871Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-13T10:25:26.092Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-13T10:25:26.095Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-13T12:35:35.595Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-13T12:35:35.605Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-13T12:41:20.642Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-13T12:41:20.650Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T06:11:18.397Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T06:11:18.402Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T06:38:29.449Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T06:38:29.460Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T06:38:31.494Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T06:38:31.508Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T06:38:32.223Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T06:38:32.228Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T07:01:02.327Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T07:01:02.333Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T07:01:05.173Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T07:01:05.179Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T10:07:05.179Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T10:07:05.182Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T12:21:55.974Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T12:21:55.980Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T12:21:59.763Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T12:21:59.766Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T12:22:09.710Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T12:22:09.713Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T12:38:31.085Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T12:38:31.091Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T12:39:00.312Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T12:39:00.317Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T12:39:44.094Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T12:39:44.103Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T13:02:33.666Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T13:02:33.672Z"}

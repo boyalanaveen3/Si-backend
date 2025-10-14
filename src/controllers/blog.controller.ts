@@ -79,19 +79,19 @@ export const createBlog = async (req: Request, res: Response) => {
 };
 
 export const updateBlog = async (req: Request, res: Response) => {
-  const { bid } = req.params;
+  const { slug } = req.params;
   const requestLog = createRequestLog(req, { includeBody: true });
 
-  if (!bid) {
-    logger.warn('Update blog missing bid', {
+  if (!slug) {
+    logger.warn('Update blog missing slug', {
       request: requestLog,
       response: createResponseLog(400),
     });
-    return res.status(400).json({ status: 400, message: 'bid is required' });
+    return res.status(400).json({ status: 400, message: 'slug is required' });
   }
 
   try {
-    const blog = await Blog.findOneAndUpdate({ bid }, req.body, { new: true });
+    const blog = await Blog.findOneAndUpdate({ slug }, req.body, { new: true });
     if (!blog) {
       logger.warn('Update blog not found', {
         request: requestLog,

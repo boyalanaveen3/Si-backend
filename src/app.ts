@@ -19,6 +19,6 @@ app.use('/api/blogs', blogRoutes);
 app.use('/api/contacts', contactRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/products', productRoutes);
-app.use('/api', customerRoutes);
+app.use('/api/customers', customerRoutes);
 app.use(errorHandler);
 export default app;
