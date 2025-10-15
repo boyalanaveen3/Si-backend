@@ -137,3 +137,5 @@
 {"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T11:24:10.071Z"}
 {"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T11:24:12.247Z"}
 {"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T11:24:12.255Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T11:31:47.496Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T11:31:47.501Z"}
