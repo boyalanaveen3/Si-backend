@@ -9,8 +9,8 @@ const auth_middleware_1 = __importDefault(require("../middlewares/auth.middlewar
 const router = (0, express_1.Router)();
 router.get('/', blog_controller_1.listBlogs);
 router.get('/:slug', blog_controller_1.getBlog);
-router.post('/', auth_middleware_1.default, blog_controller_1.createBlog);
-router.put('/:bid', auth_middleware_1.default, blog_controller_1.updateBlog);
+router.post('/create', auth_middleware_1.default, blog_controller_1.createBlog);
+router.put('/:slug', auth_middleware_1.default, blog_controller_1.updateBlog);
 router.delete('/:id', auth_middleware_1.default, blog_controller_1.deleteBlog);
 exports.default = router;
 //# sourceMappingURL=blog.routes.js.map

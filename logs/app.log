@@ -76,3 +76,64 @@
 {"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T12:39:44.103Z"}
 {"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T13:02:33.666Z"}
 {"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T13:02:33.672Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-14T13:36:22.281Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-14T13:36:22.287Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T06:04:54.056Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T06:04:54.061Z"}
+{"body":" {\n    \"title\": \"Top 5 Digital Marketing Strategies for 2025\",\n    \"slug\": \"top-5-digital-marketing-strategies-2025\",\n    \"summary\": \"Stay ahead in 2025 with data-driven marketing, AI tools, and influencer collaborations.\",\n    \"content\": \"Digital marketing continues to evolve rapidly in 2025. AI-driven personalization, influencer partnerships, and omnichannel campaigns are now at the forefront. Businesses focusing on data analytics and customer experience will gain the competitive edge. Use tools like HubSpot, Google Analytics 4, and ChatGPT to automate workflows and analyze audience behavior effectively.\",\n    \"author\": \"Admin\",\n    \"category\": \"Digital Marketing\",\n    \"image\": \"https://images.unsplash.com/photo-1556761175-4b46a572b786\",\n    \"published\": true\n  },\n","expose":true,"level":"error","logger":"app","status":400,"statusCode":400,"timestamp":"2025-10-15T07:43:09.439Z","type":"entity.parse.failed"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:44:59.461Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:44:59.468Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:45:08.950Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:45:08.956Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:45:13.243Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:45:13.249Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:45:14.202Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:45:14.208Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:45:20.963Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:45:20.970Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:45:23.658Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:45:23.664Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:45:48.244Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:45:48.250Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:47:38.094Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:47:38.100Z"}
+{"body":"{\n    \"title\": \"10 Tools Every Web Developer Should Use in 2025\",\n    \"slug\": \"10-tools-every-web-developer-should-use-2025\",\n    \"summary\": \"Boost your productivity with the best development tools this year.\",\n    \"content\": \"In 2025, developers rely on tools like VS Code, GitHub Copilot, Postman, Docker, and Vite for rapid development. Productivity and automation are key, so integrating CI/CD pipelines with GitHub Actions or Jenkins helps deploy faster and more reliably. Choose the stack that fits your team's workflow.\",\n    \"author\": \"Admin\",\n    \"category\": \"Web Development\",\n    \"image\": \"https://images.unsplash.com/photo-1519389950473-47ba0277781c\",\n    \"published\": true,\n    \"bid\":\"04\"\n  },","expose":true,"level":"error","logger":"app","status":400,"statusCode":400,"timestamp":"2025-10-15T07:49:46.148Z","type":"entity.parse.failed"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:52:17.370Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:52:17.375Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:52:19.856Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:52:19.861Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:55:43.731Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:55:43.737Z"}
+{"body":"{\n    \"title\": \"Mastering Social Media Marketing in 2025\",\n    \"slug\": \"mastering-social-media-marketing-2025\",\n    \"summary\": \"Use smart content strategies and data insights to grow your social presence.\",\n    \"content\": \"Social media continues to dominate marketing in 2025. Platforms like Instagram Reels, TikTok, and YouTube Shorts reward creative and authentic content. Brands that engage with audiences through storytelling and interactive posts see the highest engagement rates.\",\n    \"author\": \"Admin\",\n    \"category\": \"Digital Marketing\",\n    \"image\": \"https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200\",\n    \"published\": true\n  },","expose":true,"level":"error","logger":"app","status":400,"statusCode":400,"timestamp":"2025-10-15T07:56:45.613Z","type":"entity.parse.failed"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T07:58:17.012Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T07:58:17.021Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:25:38.729Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:25:38.731Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:25:42.910Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:25:42.913Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:25:51.908Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:25:51.911Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:25:53.792Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:25:53.795Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:25:58.567Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:25:58.570Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:26:01.060Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:26:01.063Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:26:05.931Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:26:05.933Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:26:11.566Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:26:11.570Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:27:38.043Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:27:38.045Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:28:23.497Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:28:23.500Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T09:28:32.230Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T09:28:32.233Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T11:02:42.646Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T11:02:42.651Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T11:02:48.171Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T11:02:48.176Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T11:24:10.059Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T11:24:10.071Z"}
+{"level":"info","logger":"app","message":"MongoDB connected","timestamp":"2025-10-15T11:24:12.247Z"}
+{"level":"info","logger":"app","message":"Server listening on port 4000","timestamp":"2025-10-15T11:24:12.255Z"}

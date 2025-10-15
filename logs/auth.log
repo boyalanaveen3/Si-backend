@@ -1,0 +1,1 @@
+{"level":"info","logger":"auth","message":"Login success","request":{"body":{"email":"naveen@example.com","password":"[REDACTED]"},"ip":"::1","method":"POST","params":{},"query":{},"url":"/api/auth/login"},"response":{"status":200},"timestamp":"2025-10-15T07:46:28.484Z"}

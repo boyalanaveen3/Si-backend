@@ -7,6 +7,8 @@ const BlogSchema = new mongoose_1.Schema({
     summary: { type: String },
     content: { type: String, required: true },
     author: { type: String },
+    category: { type: String, required: true },
+    image: { type: String, required: true },
     published: { type: Boolean, default: true },
     bid: { type: String, required: true, unique: true },
 }, { timestamps: true });
