@@ -1,0 +1,9 @@
+Add these dependencies to package.json:
+
+npm install nodemailer @types/nodemailer
+
+Or add manually to dependencies:
+"nodemailer": "^6.9.8"
+
+And to devDependencies:
+"@types/nodemailer": "^6.4.14"

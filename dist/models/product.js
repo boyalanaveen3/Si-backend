@@ -38,8 +38,8 @@ const ProductSchema = new mongoose_1.Schema({
     id: { type: String, required: true },
     title: { type: String, required: true },
     description: { type: String, required: true },
-    price: { type: Number, required: true },
-    category: { type: String }
+    category: { type: String },
+    icon: { type: String },
 });
 exports.default = mongoose_1.default.model("Products", ProductSchema);
 //# sourceMappingURL=product.js.map
