@@ -17,11 +17,9 @@ export const submitForm = async (req: Request, res: Response) => {
     const customer = await Customer.create(req.body);
     
     // Send email to admin
-    try {
-      await sendContactFormEmail(req.body);
-    } catch (emailErr: any) {
+    sendContactFormEmail(req.body).catch((emailErr: any) => {
       logger.warn('Failed to send email notification', { error: emailErr.message });
-    }
+    });
     
     const status = 201;
     logger.info('Submit customer form', {

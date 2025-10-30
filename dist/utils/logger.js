@@ -7,7 +7,7 @@ exports.createResponseLog = exports.createRequestLog = exports.getLogger = void 
 const fs_1 = __importDefault(require("fs"));
 const path_1 = __importDefault(require("path"));
 const winston_1 = __importDefault(require("winston"));
-const logDirectory = path_1.default.resolve(__dirname, '../../logs');
+const logDirectory = path_1.default.resolve(__dirname, '../../../logs');
 if (!fs_1.default.existsSync(logDirectory)) {
     fs_1.default.mkdirSync(logDirectory, { recursive: true });
 }

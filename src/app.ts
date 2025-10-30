@@ -1,7 +1,6 @@
 import express from 'express';
 import cors from 'cors';
 import morgan from 'morgan';
-import pageRoutes from './routes/page.routes';
 import blogRoutes from './routes/blog.routes';
 import authRoutes from './routes/auth.routes';
 import productRoutes from './routes/product.routes';
@@ -13,7 +12,6 @@ app.use(cors());
 app.use(express.json());
 app.use(morgan('dev'));
 
-app.use('/api/pages', pageRoutes);
 app.use('/api/blogs', blogRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/products', productRoutes);

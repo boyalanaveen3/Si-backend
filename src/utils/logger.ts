@@ -3,7 +3,7 @@ import path from 'path';
 import winston from 'winston';
 import { Request } from 'express';
 
-const logDirectory = path.resolve(__dirname, '../../logs');
+const logDirectory = path.resolve(__dirname, '../../../logs');
 
 if (!fs.existsSync(logDirectory)) {
   fs.mkdirSync(logDirectory, { recursive: true });
