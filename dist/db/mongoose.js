@@ -8,7 +8,12 @@ const mongoose_1 = __importDefault(require("mongoose"));
 const config_1 = __importDefault(require("../config"));
 const connectDB = async () => {
     try {
-        await mongoose_1.default.connect(config_1.default.mongoUri);
+        const mongoUri = config_1.default.mongoUri;
+        console.log('Connecting to MongoDB host:', new URL(mongoUri).host);
+        await mongoose_1.default.connect(mongoUri, {
+            tls: true,
+            tlsAllowInvalidCertificates: false,
+        });
         console.log('MongoDB connected');
     }
     catch (err) {

@@ -11,11 +11,11 @@ exports.default = {
     jwtSecret: process.env.JWT_SECRET || 'change_this',
     adminEmail: process.env.ADMIN_EMAIL || 'boyalanavee103@gmail.com',
     email: {
-        host: process.env.EMAIL_HOST || 'smtp.gmail.com',
+        host: process.env.EMAIL_HOST || 'smtp-relay.brevo.com',
         port: parseInt(process.env.EMAIL_PORT || '587'),
-        user: process.env.EMAIL_USER || '',
+        user: process.env.EMAIL_USER || 'apikey',
         pass: process.env.EMAIL_PASS || '',
-        from: process.env.EMAIL_FROM || '',
+        from: process.env.EMAIL_FROM || 'notifications@yourdomain.com',
     },
 };
 //# sourceMappingURL=index.js.map
