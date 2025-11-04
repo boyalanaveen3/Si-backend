@@ -15,18 +15,18 @@ const app = (0, express_1.default)();
 app.use((req, res, next) => {
     const allowedOrigin = 'https://nphub-frontend-production.up.railway.app';
     res.header('Access-Control-Allow-Origin', allowedOrigin);
+    res.header('Vary', 'Origin'); // prevent caching by proxy/CDN
     res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
-    res.header('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+    res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, Authorization');
     if (req.method === 'OPTIONS') {
         return res.sendStatus(200);
     }
     next();
 });
-// ✅ Backup using express-cors for local dev
 app.use((0, cors_1.default)({
     origin: [
         'https://nphub-frontend-production.up.railway.app',
-        'http://localhost:3000',
+        'http://localhost:1234',
     ],
     credentials: true,
 }));

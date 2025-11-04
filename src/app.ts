@@ -11,7 +11,7 @@ const app = express();
 app.use((req, res, next) => {
   const allowedOrigin = 'https://nphub-frontend-production.up.railway.app';
   res.header('Access-Control-Allow-Origin', allowedOrigin);
-  res.header('Vary', 'Origin'); // prevent caching by proxy/CDN
+  res.header('Vary', 'Origin');
   res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
   res.header(
     'Access-Control-Allow-Headers',
@@ -26,10 +26,11 @@ app.use((req, res, next) => {
 app.use(cors({
   origin: [
     'https://nphub-frontend-production.up.railway.app',
-    'http://localhost:1234',
+    'http://localhost:4000',
   ],
   credentials: true,
 }));
+
 
 
 app.use(express.json());
