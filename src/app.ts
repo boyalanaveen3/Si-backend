@@ -8,7 +8,22 @@ import customerRoutes from './routes/customer.routes';
 import errorHandler from './middlewares/error.middleware';
 
 const app = express();
-app.use(cors());
+const allowedOrigins = [
+  'https://nphub-frontend-production.up.railway.app',
+  'http://localhost:1234', // optional for local dev
+];
+
+app.use(cors({
+  origin: (origin, callback) => {
+    if (!origin || allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error('Not allowed by CORS'));
+    }
+  },
+  credentials: true, // if you're using cookies or auth headers
+}));
+
 app.use(express.json());
 app.use(morgan('dev'));
 

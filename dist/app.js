@@ -12,7 +12,22 @@ const product_routes_1 = __importDefault(require("./routes/product.routes"));
 const customer_routes_1 = __importDefault(require("./routes/customer.routes"));
 const error_middleware_1 = __importDefault(require("./middlewares/error.middleware"));
 const app = (0, express_1.default)();
-app.use((0, cors_1.default)());
+// ✅ Explicit CORS setup
+const allowedOrigins = [
+    'https://nphub-frontend-production.up.railway.app',
+    'http://localhost:1234', // optional for local dev
+];
+app.use((0, cors_1.default)({
+    origin: (origin, callback) => {
+        if (!origin || allowedOrigins.includes(origin)) {
+            callback(null, true);
+        }
+        else {
+            callback(new Error('Not allowed by CORS'));
+        }
+    },
+    credentials: true, // if you're using cookies or auth headers
+}));
 app.use(express_1.default.json());
 app.use((0, morgan_1.default)('dev'));
 app.use('/api/blogs', blog_routes_1.default);
