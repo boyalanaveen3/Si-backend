@@ -9,7 +9,7 @@ const mongoose_1 = require("./db/mongoose");
 const start = async () => {
     await (0, mongoose_1.connectDB)();
     app_1.default.listen(config_1.default.port, () => {
-        console.log(`Server listening on port ${config_1.default.port}`);
+        console.log(`Server running on port ${config_1.default.port}`);
     });
 };
 start().catch(err => {

@@ -5,17 +5,23 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 const dotenv_1 = __importDefault(require("dotenv"));
 dotenv_1.default.config();
+const getEnv = (key, fallback) => {
+    const value = process.env[key] || fallback;
+    if (!value) {
+        throw new Error(`❌ Missing environment variable: ${key}`);
+    }
+    return value;
+};
 exports.default = {
-    port: process.env.PORT || 4000,
-    mongoUri: process.env.MONGO_URI || 'mongodb://localhost:27017/website_db',
-    jwtSecret: process.env.JWT_SECRET || 'change_this',
-    adminEmail: process.env.ADMIN_EMAIL || 'boyalanavee103@gmail.com',
+    port: Number(process.env.PORT) || 4000,
+    mongoUri: getEnv("MONGO_URI"),
+    jwtSecret: getEnv("JWT_SECRET"),
     email: {
-        host: process.env.EMAIL_HOST || 'smtp-relay.brevo.com',
-        port: parseInt(process.env.EMAIL_PORT || '587'),
-        user: process.env.EMAIL_USER || 'apikey',
-        pass: process.env.EMAIL_PASS || '',
-        from: process.env.EMAIL_FROM || 'notifications@yourdomain.com',
+        host: getEnv("EMAIL_HOST", "smtp.gmail.com"),
+        port: Number(process.env.EMAIL_PORT) || 587,
+        user: getEnv("EMAIL_USER", process.env.EMAIL_FROM),
+        pass: getEnv("EMAIL_PASS"),
+        from: getEnv("EMAIL_FROM"),
     },
 };
 //# sourceMappingURL=index.js.map
