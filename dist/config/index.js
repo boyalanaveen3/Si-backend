@@ -8,7 +8,7 @@ dotenv_1.default.config();
 const getEnv = (key, fallback) => {
     const value = process.env[key] || fallback;
     if (!value) {
-        throw new Error(`❌ Missing environment variable: ${key}`);
+        throw new Error(` Missing environment variable: ${key}`);
     }
     return value;
 };
