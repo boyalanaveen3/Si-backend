@@ -1,17 +1,13 @@
-import mongoose from 'mongoose';
-import config from '../config';
+import mongoose from "mongoose";
+import config from "../config";
 
 export const connectDB = async () => {
   try {
-    const mongoUri = config.mongoUri;
-    console.log('Connecting to MongoDB host:', new URL(mongoUri).host);
-    await mongoose.connect(mongoUri, {
-      tls: true,
-      tlsAllowInvalidCertificates: false,
-    });
-    console.log('MongoDB connected');
+    console.log("Connecting to MongoDB host:", new URL(config.mongoUri).host);
+    await mongoose.connect(config.mongoUri);
+    console.log("✅ MongoDB connected successfully");
   } catch (err) {
-    console.error('MongoDB connection error', err);
+    console.error("❌ MongoDB connection failed:", err);
     process.exit(1);
   }
 };

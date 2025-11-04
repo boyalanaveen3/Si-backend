@@ -1,8 +1,8 @@
-import { Request, Response } from 'express';
-import bcrypt from 'bcrypt';
-import jwt from 'jsonwebtoken';
-import User from '../models/User.model';
-import config from '../config';
+import { Request, Response } from "express";
+import bcrypt from "bcrypt";
+import jwt from "jsonwebtoken";
+import User from "../models/User.model";
+import config from "../config";
 import {
   createRequestLog,
   createResponseLog,
