@@ -23,7 +23,7 @@ app.use((req, res, next) => {
 app.use(cors({
   origin: [
     'https://nphub-frontend-production.up.railway.app',
-    'http://localhost:3000',
+    'http://localhost:4000',
   ],
   credentials: true,
 }));
