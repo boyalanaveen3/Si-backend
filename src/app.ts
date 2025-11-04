@@ -8,20 +8,24 @@ import customerRoutes from './routes/customer.routes';
 import errorHandler from './middlewares/error.middleware';
 
 const app = express();
-const allowedOrigins = [
-  'https://nphub-frontend-production.up.railway.app',
-  'http://localhost:1234', // optional for local dev
-];
+app.use((req, res, next) => {
+  const allowedOrigin = 'https://nphub-frontend-production.up.railway.app';
+  res.header('Access-Control-Allow-Origin', allowedOrigin);
+  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
+  res.header('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+  if (req.method === 'OPTIONS') {
+    return res.sendStatus(200);
+  }
+  next();
+});
 
+// ✅ Backup using express-cors for local dev
 app.use(cors({
-  origin: (origin, callback) => {
-    if (!origin || allowedOrigins.includes(origin)) {
-      callback(null, true);
-    } else {
-      callback(new Error('Not allowed by CORS'));
-    }
-  },
-  credentials: true, // if you're using cookies or auth headers
+  origin: [
+    'https://nphub-frontend-production.up.railway.app',
+    'http://localhost:3000',
+  ],
+  credentials: true,
 }));
 
 app.use(express.json());
