@@ -4,7 +4,8 @@ import { connectDB } from './db/mongoose';
 
 const start = async () => {
   await connectDB();
-  app.listen(config.port, () => {
+  const PORT = process.env.PORT || config.port || 4000;
+  app.listen(PORT, () => {
     console.log(`Server running on port ${config.port}`);
   });
   
