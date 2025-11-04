@@ -1,28 +1,15 @@
 import nodemailer from "nodemailer";
-import config from "../config";
 
-//  Create reusable transporter for Brevo
 const transporter = nodemailer.createTransport({
-  host: config.email.host || "smtp-relay.brevo.com",
-  port: Number(config.email.port) || 587,
-  secure: false, // STARTTLS
+  host: process.env.EMAIL_HOST,
+  port: Number(process.env.EMAIL_PORT),
+  secure: true, // use SSL for Gmail (port 465)
   auth: {
-    user: config.email.user, // your verified Brevo sender email
-    pass: config.email.pass, // Brevo SMTP key
+    user: process.env.EMAIL_USER,
+    pass: process.env.EMAIL_PASS,
   },
 });
 
-//  Verify SMTP connection (optional but useful in dev)
-(async () => {
-  try {
-    await transporter.verify();
-    console.log(" SMTP Server is ready to take messages ✉️");
-  } catch (error) {
-    console.error(" SMTP Connection Error:", error);
-  }
-})();
-
-// Function to send contact form emails
 export const sendContactFormEmail = async (data: {
   name: string;
   email: string;
@@ -30,8 +17,8 @@ export const sendContactFormEmail = async (data: {
   message: string;
 }) => {
   const mailOptions = {
-    from: `"NP Hub" <${config.email.from}>`, // must match verified Brevo sender
-    to: "nphub33@gmail.com",
+    from: `"NP Hub" <${process.env.EMAIL_FROM}>`,
+    to: process.env.EMAIL_FROM,
     subject: "📩 New Contact Form Submission",
     html: `
       <h2>New Contact Form Submission</h2>
@@ -45,10 +32,10 @@ export const sendContactFormEmail = async (data: {
 
   try {
     const info = await transporter.sendMail(mailOptions);
-    console.log(" Email sent successfully:", info.messageId);
+    console.log(" Email sent:", info.messageId);
     return info;
   } catch (error) {
-    console.error(" Failed to send email notification:", error);
+    console.error(" Email send failed:", error);
     throw error;
   }
 };
