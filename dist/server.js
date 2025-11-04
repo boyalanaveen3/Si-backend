@@ -8,7 +8,8 @@ const config_1 = __importDefault(require("./config"));
 const mongoose_1 = require("./db/mongoose");
 const start = async () => {
     await (0, mongoose_1.connectDB)();
-    app_1.default.listen(config_1.default.port, () => {
+    const PORT = process.env.PORT || 4000;
+    app_1.default.listen(PORT, () => {
         console.log(`Server running on port ${config_1.default.port}`);
     });
 };

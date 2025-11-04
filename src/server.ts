@@ -1,12 +1,11 @@
 import app from './app';
-import config from './config';
 import { connectDB } from './db/mongoose';
 
 const start = async () => {
   await connectDB();
   const PORT = process.env.PORT  || 4000;
   app.listen(PORT, () => {
-    console.log(`Server running on port ${config.port}`);
+    console.log(`Server running on port ${PORT}`);
   });
   
 };
