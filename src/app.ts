@@ -9,46 +9,48 @@ import errorHandler from './middlewares/error.middleware.js';
 
 const app = express();
 
-const allowedOrigins = [
-  'https://nphub-frontend-production.up.railway.app', //  your deployed frontend
-  'http://localhost:1234', // local dev
-  'http://localhost:3000', // optional for Next.js
-];
+const FRONTEND_URL = 'https://nphub-frontend-production.up.railway.app';
 
+app.use((req, _res, next) => {
+  console.log('🔹 Incoming Origin:', req.headers.origin);
+  next();
+});
+
+// ✅ Works both locally and on Railway
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin) return callback(null, true); // allow Postman, SSR, etc.
-
-      // normalize (remove trailing slashes)
-      const normalizedOrigin = origin.replace(/\/$/, '');
-      if (allowedOrigins.includes(normalizedOrigin)) {
+      if (!origin) return callback(null, true);
+      if (origin === FRONTEND_URL || origin.startsWith('http://localhost')) {
         return callback(null, true);
       }
-
-      console.warn(` Blocked by CORS: ${origin}`);
-      return callback(new Error('CORS not allowed for this origin'));
+      console.warn(`CORS Blocked Origin: ${origin}`);
+      return callback(new Error('CORS not allowed'));
     },
-    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-    allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true,
   })
 );
 
-// Handle preflight requests properly
-app.options('*', cors());
+// ✅ Explicit fallback for Railway proxies
+app.use((req, res, next) => {
+  res.header('Access-Control-Allow-Origin', FRONTEND_URL);
+  res.header('Access-Control-Allow-Credentials', 'true');
+  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS');
+  res.header('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+  if (req.method === 'OPTIONS') {
+    return res.sendStatus(204);
+  }
+  next();
+});
 
-// Core middlewares
 app.use(express.json());
 app.use(morgan('dev'));
 
-// Routes
 app.use('/api/blogs', blogRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/products', productRoutes);
 app.use('/api/customers', customerRoutes);
 
-// Error middleware
 app.use(errorHandler);
 
 export default app;
