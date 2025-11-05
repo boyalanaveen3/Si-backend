@@ -10,7 +10,7 @@ import errorHandler from './middlewares/error.middleware.js';
 const app = express();
 
 const allowedOrigins = [
-  'https://nphub-frontend-production.up.railway.app', // ✅ your deployed frontend
+  'https://nphub-frontend-production.up.railway.app', //  your deployed frontend
   'http://localhost:1234', // local dev
   'http://localhost:3000', // optional for Next.js
 ];
@@ -26,7 +26,7 @@ app.use(
         return callback(null, true);
       }
 
-      console.warn(`❌ Blocked by CORS: ${origin}`);
+      console.warn(` Blocked by CORS: ${origin}`);
       return callback(new Error('CORS not allowed for this origin'));
     },
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
