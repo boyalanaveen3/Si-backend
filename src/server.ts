@@ -9,7 +9,7 @@ const start = async () => {
     // Railway gives dynamic port; fallback to 4000 for local
     const PORT:any = process.env.PORT || config.port || 4000;
 
-    // Listen on all network interfaces (important for Railway)
+    // Listen on all network interfaces 
     app.listen(PORT, '0.0.0.0', () => {
       console.log(`Server running on port ${PORT}`);
     });
