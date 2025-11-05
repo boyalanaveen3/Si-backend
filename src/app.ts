@@ -9,15 +9,27 @@ import errorHandler from './middlewares/error.middleware';
 
 const app = express();
 
-app.use(cors({
-  origin: [
-    'https://nphub-frontend-production.up.railway.app',
-    'http://localhost:4000',
-  ],
-  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization'],
-  credentials: true,
-}));
+const allowedOrigins = [
+  'https://nphub-frontend-production.up.railway.app', // Production frontend
+  'http://localhost:1234', // Local dev (adjust if your frontend runs elsewhere)
+];
+
+app.use(
+  cors({
+    origin: (origin, callback) => {
+      // Allow requests with no origin (like mobile apps or curl)
+      if (!origin) return callback(null, true);
+      if (allowedOrigins.includes(origin)) return callback(null, true);
+      return callback(new Error('CORS not allowed for this origin'));
+    },
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
+    credentials: true,
+  })
+);
+
+// handle preflight requests
+app.options('*', cors());
 
 app.use(express.json());
 app.use(morgan('dev'));
