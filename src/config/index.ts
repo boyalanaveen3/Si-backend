@@ -10,7 +10,6 @@ const getEnv = (key: string, fallback?: string): string => {
 };
 
 export default {
-  port: Number(process.env.PORT) || 4000,
   mongoUri: getEnv("MONGO_URI"),
   jwtSecret: getEnv("JWT_SECRET"),
   email: {
