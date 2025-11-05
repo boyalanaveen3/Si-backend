@@ -9,47 +9,46 @@ import errorHandler from './middlewares/error.middleware.js';
 
 const app = express();
 
-// ✅ Allowed origins — add all frontends that will access your API
 const allowedOrigins = [
-  'https://nphub-frontend-production.up.railway.app', // Production frontend
-  'http://localhost:1234', // Local dev
-  'http://localhost:3000', // (Optional) if using Next.js locally
+  'https://nphub-frontend-production.up.railway.app', // ✅ your deployed frontend
+  'http://localhost:1234', // local dev
+  'http://localhost:3000', // optional for Next.js
 ];
 
-// ✅ Configure CORS safely
 app.use(
   cors({
     origin: (origin, callback) => {
-      // Allow requests with no Origin (Postman, mobile apps, server-side)
-      if (!origin) return callback(null, true);
+      if (!origin) return callback(null, true); // allow Postman, SSR, etc.
 
-      if (allowedOrigins.includes(origin)) {
+      // normalize (remove trailing slashes)
+      const normalizedOrigin = origin.replace(/\/$/, '');
+      if (allowedOrigins.includes(normalizedOrigin)) {
         return callback(null, true);
-      } else {
-        console.warn(`❌ Blocked by CORS: ${origin}`);
-        return callback(new Error('CORS not allowed for this origin'));
       }
+
+      console.warn(`❌ Blocked by CORS: ${origin}`);
+      return callback(new Error('CORS not allowed for this origin'));
     },
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
-    credentials: true, // Allow cookies and Authorization headers
+    credentials: true,
   })
 );
 
-// ✅ Handle preflight requests globally
+// Handle preflight requests properly
 app.options('*', cors());
 
-// ✅ Middleware
+// Core middlewares
 app.use(express.json());
 app.use(morgan('dev'));
 
-// ✅ Routes
+// Routes
 app.use('/api/blogs', blogRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/products', productRoutes);
 app.use('/api/customers', customerRoutes);
 
-// ✅ Error handling
+// Error middleware
 app.use(errorHandler);
 
 export default app;
