@@ -1,0 +1,17 @@
+{
+  "tasks": {
+    "dev": "deno run -A --watch app.ts",
+    "start": "deno run -A app.ts"
+  },
+  "imports": {
+    "express": "npm:express",
+    "cors": "npm:cors",
+    "morgan": "npm:morgan",
+    "dotenv": "npm:dotenv"
+  },
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": false,
+    "noEmit": true
+  }
+}
