@@ -6,7 +6,9 @@ import authRoutes from './routes/auth.routes.js';
 import productRoutes from './routes/product.routes.js';
 import customerRoutes from './routes/customer.routes.js';
 import errorHandler from './middlewares/error.middleware.js';
-
+import "npm:express";
+import "npm:cors";
+import "npm:morgan";
 const app = express();
 
 const FRONTEND_URL = 'https://nphub-frontend-production.up.railway.app';
