@@ -1,0 +1,15 @@
+{
+  "tasks": {
+    "start": "deno run -A src/app.ts"
+  },
+  "imports": {
+    "express": "npm:express",
+    "cors": "npm:cors",
+    "morgan": "npm:morgan",
+    "blogRoutes": "./src/routes/blogRoutes.ts",
+    "authRoutes": "./src/routes/authRoutes.ts",
+    "productRoutes": "./src/routes/productRoutes.ts",
+    "customRoutes": "./src/routes/customRoutes.ts",
+    "errorHandler": "./src/middlewares/errorHandler.ts"
+  }
+}
