@@ -1,6 +1,6 @@
 {
   "tasks": {
-    "start": "deno run -A src/app.ts"
+    "start": "deno run -A src/server.ts"
   },
   "imports": {
     "express": "npm:express",
