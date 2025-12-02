@@ -1,6 +1,5 @@
 import { Request, Response } from 'express';
 import Customer from '../models/Customer.model';
-import { sendContactFormEmail } from '../utils/email';
 import {
   createRequestLog,
   createResponseLog,
@@ -15,11 +14,6 @@ export const submitForm = async (req: Request, res: Response) => {
 
   try {
     const customer = await Customer.create(req.body);
-    
-    // Send email to admin
-    sendContactFormEmail(req.body).catch((emailErr: any) => {
-      logger.warn('Failed to send email notification', { error: emailErr.message });
-    });
     
     const status = 201;
     logger.info('Submit customer form', {

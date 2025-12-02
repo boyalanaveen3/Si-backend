@@ -15,12 +15,5 @@ const getEnv = (key, fallback) => {
 exports.default = {
     mongoUri: getEnv("MONGO_URI"),
     jwtSecret: getEnv("JWT_SECRET"),
-    email: {
-        host: getEnv("EMAIL_HOST", "smtp.gmail.com"),
-        port: Number(process.env.EMAIL_PORT) || 587,
-        user: getEnv("EMAIL_USER", process.env.EMAIL_FROM),
-        pass: getEnv("EMAIL_PASS"),
-        from: getEnv("EMAIL_FROM"),
-    },
 };
 //# sourceMappingURL=index.js.map

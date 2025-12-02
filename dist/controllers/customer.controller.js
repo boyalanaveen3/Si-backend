@@ -5,7 +5,6 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.getSubmissions = exports.submitForm = void 0;
 const Customer_model_1 = __importDefault(require("../models/Customer.model"));
-const email_1 = require("../utils/email");
 const logger_1 = require("../utils/logger");
 const logger = (0, logger_1.getLogger)('customer');
 // User submits form (public)
@@ -13,10 +12,6 @@ const submitForm = async (req, res) => {
     const requestLog = (0, logger_1.createRequestLog)(req, { includeBody: true });
     try {
         const customer = await Customer_model_1.default.create(req.body);
-        // Send email to admin
-        (0, email_1.sendContactFormEmail)(req.body).catch((emailErr) => {
-            logger.warn('Failed to send email notification', { error: emailErr.message });
-        });
         const status = 201;
         logger.info('Submit customer form', {
             request: requestLog,
